@@ -1,0 +1,2 @@
+# automatic-eureka
+faz tudo!
